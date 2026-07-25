@@ -1,0 +1,1 @@
+This study presents a comprehensive visualization-based analysis of mobile usage patterns derived from a structured survey conducted across diverse demographic groups. The primary objective was to examine user behavior, screen time distribution, application preferences, and the impact of mobile technology on daily activities.
